@@ -1,0 +1,9 @@
+@pack|🐧|Systems and servers|Linux, Windows, networks
+os|💻|
+os/linux|🐧|\e[33m\uf17c \e[0m
+os/linux/bash|📜|\ue795 
+os/linux/tasks|🔧|
+os/windows|🪟|\e[34m\ue70f \e[0m
+os/windows/tasks|+🔧|
+network|🌐|\e[96m\U000f059f \e[0m
+services|📡|\e[34m\uf233 \e[0m

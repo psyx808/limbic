@@ -1,0 +1,81 @@
+#!/usr/bin/env bash
+source "${LIMBIC_STYLE:-$HOME/.local/share/limbic/lib/style.sh}"
+
+h1 "limbic"
+center "✨ everything a note can do, in one note ✨"
+hr
+echo
+text "This note is a small script. Read it here, then run \`l -e showcase\` to see **how each effect is made** and steal whatever you like."
+
+h2 "🔠 Six headings"
+h1 -c violet "h1"
+h2 "h2 · chapter"
+h3 "h3 · section"
+h4 "h4 · topic"
+h5 "h5 · detail"
+h6 "h6 · fine print"
+
+h2 "🎨 Color and alignment"
+h -c violet "violet, centered"
+h -c green "green, centered"
+h -l -c cyan "cyan, to the left"
+h -r -c "#ff9e5c" "any hex color, to the right"
+grad -m "a line that fades from violet to green"
+echo
+badge violet green cyan pink amber blue
+
+h2 "📝 Text"
+text "Inline marks: **bold**, *italic*, \`code\`, ==highlight==, ~~gone~~, a [link](https://github.com/psyx808/limbic), a [[linked note]] and a #tag."
+echo
+quote "The street finds its own uses for things." "William Gibson"
+
+h2 "💻 Commands"
+p 'sudo nmap -sV -p <ports> <target> | tee scan.txt'
+p 'export TOKEN="$(cat ~/.token)" && curl -H "Authorization: $TOKEN" https://api.example.com'
+echo
+text "Copy any of them with \`l -y showcase\`. It asks you to fill in the <blanks>."
+
+h2 "🧬 Code"
+code python <<'PY'
+def jack_in(user, speed=88):
+    # welcome to the grid
+    return f"{user} online at {speed} MHz"
+
+print(jack_in("psyx808"))
+PY
+
+h2 "📊 Tables"
+table -a lcr \
+  "Port | Service | Risk" \
+  "22 | \`ssh\` | low" \
+  "80 | \`http\` | medium" \
+  "3389 | \`rdp\` | **high**"
+
+h2 "📦 Boxes and callouts"
+box -c green -t "Mission" "Boxes wrap long text for you, and they accept a title, a color and **inline marks**."
+echo
+note "Something worth knowing."
+echo
+tip "Something that saves you time."
+echo
+warning "Something to be careful with."
+echo
+danger "Something you do not want to run twice."
+
+h2 "✅ Lists and tasks"
+li "A list item"
+li "Another one, with an emoji 🛸"
+task -x "Install limbic"
+task "Write my first note"
+
+h2 "🔋 Meters"
+bar 92 "neon"
+bar 64 "sleep"
+bar 38 "caffeine left"
+
+h2 "🌆 Images"
+show -w 60 -t "neon_city.png" neon_city.png
+
+echo
+hr
+grad -m "now make it yours"
