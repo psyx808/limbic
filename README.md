@@ -22,7 +22,7 @@
 <br>
 
 > [!NOTE]
-> ### 💜 From the author
+> ### 💜 From the author 💚
 >
 > I have been using this tool since 2022 as a companion to Obsidian. Not to replace it, but as a lightweight way to jot down quick, aesthetic notes. Its low RAM usage has saved me from numerous crashes, especially when working with large amounts of notes. On top of that, I can run it straight from the terminal with one simple command:
 >
